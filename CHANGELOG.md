@@ -29,6 +29,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### 🛡️ Security & Hardening
 
+- **Update Vulnerable Rust Dependencies**: Upgrade vulnerable transitive cryptography crates and remove the obsolete cargo-audit exception (#156).
+
 - **Redact Decrypted Plaintext in `toString()`**: Prevent decrypted message contents from appearing in diagnostic string representations (#125).
 
 ### 📚 Documentation
