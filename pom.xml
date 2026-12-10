@@ -30,7 +30,7 @@
         <assertj.version>3.27.7</assertj.version>
 
         <!-- Tools dependencies versions -->
-        <exec-plugin.version>3.7.0</exec-plugin.version>
+        <exec-plugin.version>3.8.0</exec-plugin.version>
         <resource-plugin.version>3.5.0</resource-plugin.version>
         <compiler-plugin.version>3.16.0</compiler-plugin.version>
         <surefire-plugin.version>3.6.1</surefire-plugin.version>
@@ -40,9 +40,9 @@
         <jar-plugin.version>3.5.1</jar-plugin.version>
         <clean-plugin.version>3.5.0</clean-plugin.version>
         <sonar.version>5.9.0.7382</sonar.version>
-        <git-commit-id.version>10.0.1</git-commit-id.version>
+        <git-commit-id.version>10.0.2</git-commit-id.version>
         <dependency.version>2.21.0</dependency.version>
-        <versions-plugin.version>2.25.3</versions-plugin.version>
+        <versions-plugin.version>2.26.0</versions-plugin.version>
         <dependency-plugin.version>3.11.0</dependency-plugin.version>
         <enforcer-plugin.version>3.7.0</enforcer-plugin.version>
         <source-plugin.version>3.4.0</source-plugin.version>
